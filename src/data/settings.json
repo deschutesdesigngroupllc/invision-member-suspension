@@ -1,1 +1,14 @@
-[]
+[
+    {
+        "key": "membersuspension_suspension_email",
+        "default": ""
+    },
+    {
+        "key": "membersuspension_suspension_group",
+        "default": ""
+    },
+    {
+        "key": "membersuspension_unsuspension_email",
+        "default": ""
+    }
+]

@@ -1,1 +1,10 @@
-{}
+{
+    "system": {
+        "member": {
+            "member_manage": "member_manage"
+        },
+        "settings": {
+            "settings_manage": "settings_manage"
+        }
+    }
+}

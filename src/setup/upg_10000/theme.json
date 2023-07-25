@@ -1,0 +1,20 @@
+{
+    "html": {
+        "added": [
+            "admin\/memberprofile\/suspension",
+            "front\/system\/suspended"
+        ],
+        "edited": [],
+        "removed": []
+    },
+    "css": {
+        "added": [],
+        "edited": [],
+        "removed": []
+    },
+    "resources": {
+        "added": [],
+        "edited": [],
+        "removed": []
+    }
+}

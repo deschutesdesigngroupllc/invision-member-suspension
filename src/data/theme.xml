@@ -1,2 +1,38 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<theme name="Default" author_name="Invision Power Services, Inc" author_url="https://www.invisioncommunity.com"/>
+<theme name="Default" author_name="Invision Power Services, Inc" author_url="https://www.invisioncommunity.com">
+ <template template_group="memberprofile" template_name="suspension" template_data="$member, $updatedAt = null" template_location="admin" template_app="membersuspension"><![CDATA[<div class='acpMemberView_contentStats ipsBox ipsSpacer_bottom'>
+    <h2 class='ipsBox_titleBar ipsType_reset'>
+        <i class="fa fa-ban ipsBox_titleBar__icon" aria-hidden="true"></i>
+        {lang="membersuspension_suspension"}
+    </h2>
+    <div class='ipsPadding_horizontal ipsPadding_bottom'>
+        <div class="ipsClearfix">
+            {{if member.hasAcpRestriction( 'core', 'members', 'member_suspend' ) and !$member->isAdmin() and $member->member_id != member.member_id}}
+                {{if !$member->suspended}}
+                    <a href="{url="app=membersuspension&module=system&controller=member&do=suspend&id={$member->member_id}"}" class="ipsButton ipsButton_light ipsButton_small ipsButton_fullWidth">
+                        {lang="membersuspension_suspend"}
+                    </a>
+                {{else}}
+                    <a href="{url="app=membersuspension&module=system&controller=member&do=unsuspend&id={$member->member_id}"}" class="ipsButton ipsButton_light ipsButton_small ipsButton_fullWidth">
+                        {lang="membersuspension_unsuspend"}
+                    </a>
+                {{endif}}
+            {{endif}}
+        </div>
+        {{if $updatedAt}}
+            <div class="ipsSpacer_half ipsSpacer_top ipsType_light">
+                {lang="membersuspension_suspended_on" sprintf="$updatedAt"}
+            </div>
+        {{endif}}
+    </div>
+</div>
+]]></template>
+ <template template_group="system" template_name="suspended" template_data="" template_location="front" template_app="membersuspension"><![CDATA[<section class='ipsType_center ipsPad ipsBox'>
+    <br>
+    <i class='ipsType_huge fa fa-ban'></i>
+    <h1 class='ipsType_veryLarge'>{lang="membersuspension_suspended"}</h1>
+    <p class='ipsType_large'>
+        {lang="membersuspension_suspended_desc"}
+    </p>
+</section>]]></template>
+</theme>

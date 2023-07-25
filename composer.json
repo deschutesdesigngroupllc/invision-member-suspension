@@ -1,2 +1,5 @@
 {
+  "config": {
+    "vendor-dir": "sourcs/vendor"
+  }
 }

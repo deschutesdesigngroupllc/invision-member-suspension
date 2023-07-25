@@ -1,0 +1,14 @@
+{
+    "core": {
+        "EditorLocations": {
+            "MemberSuspensionEmail": "IPS\\membersuspension\\extensions\\core\\EditorLocations\\MemberSuspensionEmail",
+            "MemberUnsuspensionEmail": "IPS\\membersuspension\\extensions\\core\\EditorLocations\\MemberUnsuspensionEmail"
+        },
+        "MemberACPProfileBlocks": {
+            "MemberSuspension": "IPS\\membersuspension\\extensions\\core\\MemberACPProfileBlocks\\MemberSuspension"
+        },
+        "Notifications": {
+            "Suspended": "IPS\\membersuspension\\extensions\\core\\Notifications\\Suspended"
+        }
+    }
+}

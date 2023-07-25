@@ -1,0 +1,44 @@
+{
+    "normal": {
+        "added": [
+            "__app_membersuspension",
+            "menutab__membersuspension_icon",
+            "notifications__membersuspension_Suspended",
+            "notifications__membersuspension_Suspended_desc",
+            "mailsub__membersuspension_notification_unsuspended",
+            "mailsub__membersuspension_notification_suspended",
+            "membersuspension_notification_suspended",
+            "membersuspension_notification_suspended_desc",
+            "membersuspension_notification_unsuspended",
+            "membersuspension_notification_unsuspended_desc",
+            "menutab__membersuspension",
+            "menu__membersuspension_system",
+            "menu__membersuspension_system_member",
+            "menu__membersuspension_system_settings",
+            "membersuspension_suspension_settings",
+            "membersuspension_suspension_group",
+            "membersuspension_suspension_group_desc",
+            "membersuspension_suspension_email",
+            "membersuspension_suspension_email_desc",
+            "membersuspension_unsuspension_email",
+            "membersuspension_unsuspension_email_desc",
+            "membersuspension_suspend",
+            "membersuspension_suspend_message",
+            "membersuspension_unsuspend",
+            "membersuspension_unsuspend_message",
+            "membersuspension_suspended_on",
+            "membersuspension_suspension",
+            "membersuspension_suspended",
+            "membersuspension_suspended_desc_admin",
+            "membersuspension_suspended_desc",
+            "membersuspension_remove"
+        ],
+        "edited": [],
+        "removed": []
+    },
+    "js": {
+        "added": [],
+        "edited": [],
+        "removed": []
+    }
+}

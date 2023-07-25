@@ -1,5 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <language>
- <app key="yourappkey" version="10000">
+ <app key="membersuspension" version="10000">
+  <word key="__app_membersuspension" js="0">Member Suspension</word>
+  <word key="menutab__membersuspension_icon" js="0">ban</word>
+  <word key="notifications__membersuspension_Suspended" js="0">Suspensions</word>
+  <word key="notifications__membersuspension_Suspended_desc" js="0">Notifications relating to your account suspension status.</word>
+  <word key="mailsub__membersuspension_notification_unsuspended" js="0">You account has been unsuspended</word>
+  <word key="mailsub__membersuspension_notification_suspended" js="0">You account has been suspended</word>
+  <word key="membersuspension_notification_suspended" js="0">You account has been suspended</word>
+  <word key="membersuspension_notification_suspended_desc" js="0">Please check your email for further instructions.</word>
+  <word key="membersuspension_notification_unsuspended" js="0">You account has been unsuspended</word>
+  <word key="membersuspension_notification_unsuspended_desc" js="0">You are free to use the website again.</word>
+  <word key="menutab__membersuspension" js="0">Member Suspension</word>
+  <word key="menu__membersuspension_system" js="0">System</word>
+  <word key="menu__membersuspension_system_member" js="0">Suspensions</word>
+  <word key="menu__membersuspension_system_settings" js="0">Settings</word>
+  <word key="membersuspension_suspension_settings" js="0">Settings</word>
+  <word key="membersuspension_suspension_group" js="0">Suspension Group</word>
+  <word key="membersuspension_suspension_group_desc" js="0">The group the member will be moved to when their account is suspended.</word>
+  <word key="membersuspension_suspension_email" js="0">Suspension Email</word>
+  <word key="membersuspension_suspension_email_desc" js="0">Content that will be included in the email sent to the suspended member.</word>
+  <word key="membersuspension_unsuspension_email" js="0">Unsuspension Email</word>
+  <word key="membersuspension_unsuspension_email_desc" js="0">Content that will be included in the email sent to the unsuspended member.</word>
+  <word key="membersuspension_suspend" js="0">Suspend Member</word>
+  <word key="membersuspension_suspend_message" js="0">The member has been suspended.</word>
+  <word key="membersuspension_unsuspend" js="0">Unsuspend Member</word>
+  <word key="membersuspension_unsuspend_message" js="0">The member has been unsuspended.</word>
+  <word key="membersuspension_suspended_on" js="0">The member's suspension was last updated %s</word>
+  <word key="membersuspension_suspension" js="0">Suspension</word>
+  <word key="membersuspension_suspended" js="0">Suspended</word>
+  <word key="membersuspension_suspended_desc_admin" js="0">Member has been suspended.</word>
+  <word key="membersuspension_suspended_desc" js="0">Your account has been suspended. Please check your email for further instructions.</word>
+  <word key="membersuspension_remove" js="0">Remove Suspension</word>
  </app>
 </language>

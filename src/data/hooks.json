@@ -1,1 +1,22 @@
-{}
+{
+    "Member": {
+        "type": "C",
+        "class": "\\IPS\\Member"
+    },
+    "Front": {
+        "type": "C",
+        "class": "\\IPS\\Dispatcher\\Front"
+    },
+    "Main": {
+        "type": "C",
+        "class": "\\IPS\\core\\extensions\\core\\MemberACPProfileTabs\\Main"
+    },
+    "header": {
+        "type": "S",
+        "class": "\\IPS\\Theme\\class_core_admin_memberprofile"
+    },
+    "Login": {
+        "type": "C",
+        "class": "\\IPS\\Login"
+    }
+}
